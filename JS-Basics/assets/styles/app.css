@@ -1,0 +1,20 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Roboto', open-sans;
+}
+
+body {
+  margin: 0;
+}
+
+header {
+  background: #0c39ca;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  width: 100%;
+}
+
